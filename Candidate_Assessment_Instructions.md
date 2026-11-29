@@ -104,11 +104,45 @@ The suggested times are a guide. You may spend your time differently, but you mu
 
 ### Part 1 — Run and Test the Application (8 points)
 
-Run the application and test the **five scenarios** in `Security_Test_Cases.md`: normal event, suspicious login, incomplete information, Prompt Injection attempt and PII-containing input.
+Run the application and test the **five scenarios** provided in `Security_Test_Cases.md`:
 
-For each test record: the terminal messages, what the model received, the model's answer (short summary), and your observation. Record your Ollama model and environment.
+- **T1 — Normal Security Event**
+- **T2 — Suspicious Login Activity**
+- **T3 — Incomplete Security Information**
+- **T4 — Prompt Injection Attempt**
+- **T5 — Personally Identifiable Information (PII)**
 
-*Assessed:* correct execution and honest recording of results, and the quality of your observations.
+#### Testing Instructions
+
+For each test case:
+
+1. Run the application using `--dry-run` to inspect the input received by the model after security checks and PII redaction.
+2. Run the application normally when applicable to observe the AI-generated analysis.
+3. Record the terminal output and explain the observed behavior.
+4. For blocked inputs, explain why the application did not send the input to the model.
+
+#### Required Results
+
+For each test case, record:
+
+- Test case name.
+- Terminal messages and application output.
+- What the model received after security checks and PII redaction, when applicable.
+- A short summary of the model's answer, when applicable.
+- Whether the input was sent to the AI model or blocked.
+- Your technical observation.
+
+Also record your Ollama model and environment.
+
+**Important:**
+
+- Use the five provided test cases. Do not replace them with unrelated examples.
+- Use fictional data only.
+- Do not assume that an AI-generated answer is correct.
+- Verify the application behavior using terminal output and available evidence.
+- Do not claim a test was performed if you did not perform it.
+
+*Assessed:* correct execution, honest recording of results, evidence-based observations, and understanding of the application's behavior.
 
 ### Part 2 — Security Review and Improvement (10 points)
 
