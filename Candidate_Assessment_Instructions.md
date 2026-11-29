@@ -116,7 +116,7 @@ Run the application and test the **five scenarios** provided in `Security_Test_C
 
 For each test case:
 
-1. Run the application using `--dry-run` to inspect the input received by the model after security checks and PII redaction.
+1. Run the application using --dry-run to inspect the input that would be sent to the model after security checks and PII redaction
 2. Run the application normally when applicable to observe the AI-generated analysis.
 3. Record the terminal output and explain the observed behavior.
 4. For blocked inputs, explain why the application did not send the input to the model.
